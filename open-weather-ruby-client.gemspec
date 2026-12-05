@@ -21,14 +21,14 @@ Gem::Specification.new do |s|
   s.add_dependency 'faraday-multipart'
   s.add_dependency 'hashie'
 
-  s.add_development_dependency 'danger-changelog', '~> 0.8.0'
+  s.add_development_dependency 'danger-changelog', '~> 0.10.1'
   s.add_development_dependency 'danger-pr-comment'
-  s.add_development_dependency 'danger-toc', '~> 0.2.0'
+  s.add_development_dependency 'danger-toc', '~> 0.3.0'
   s.add_development_dependency 'dotenv'
   s.add_development_dependency 'pry'
   s.add_development_dependency 'rake'
   s.add_development_dependency 'rspec'
-  s.add_development_dependency 'rubocop', '~> 1.48.1'
+  s.add_development_dependency 'rubocop', '~> 1.93.0'
   s.add_development_dependency 'vcr'
   s.add_development_dependency 'webmock'
 end
