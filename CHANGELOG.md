@@ -1,5 +1,8 @@
 ### 0.8.2 (Next)
 
+* [#64](https://github.com/dblock/open-weather-ruby-client/pull/64): Pins GitHub Actions to commit SHAs, and sets up Dependabot to update ruby-gem-release and its release workflow in one pull request - [@dblock](https://github.com/dblock).
+* [#64](https://github.com/dblock/open-weather-ruby-client/pull/64): Updates danger-pr-comment to 0.4.0 - [@dblock](https://github.com/dblock).
+* [#64](https://github.com/dblock/open-weather-ruby-client/pull/64): Upgrades ruby-gem-release to 0.12.0 - [@dblock](https://github.com/dblock).
 * Your contribution here.
 
 ### 0.8.1 (2026/11/24)

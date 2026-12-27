@@ -9,7 +9,7 @@ group :development do
   gem 'benchmark-ips'
   if RUBY_ENGINE == 'ruby' && Gem::Version.new(RUBY_VERSION) >= Gem::Version.new('3.3')
     gem 'commonmarker', '~> 3.0', require: false
-    gem 'ruby-gem-release', '0.9.0', require: false
+    gem 'ruby-gem-release', '0.12.0', require: false
   end
 end
 
